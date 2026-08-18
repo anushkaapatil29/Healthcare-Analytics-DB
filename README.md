@@ -284,7 +284,7 @@ It demonstrates how SQL can be used to analyze:
 * Billing and payment status
 * Medication records
 
-## 👩‍💻 Author
+##  Author
 
 **Anushka Patil**
 
